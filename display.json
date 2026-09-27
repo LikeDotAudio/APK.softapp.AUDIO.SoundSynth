@@ -9,5 +9,5 @@
   "description": "EVENT: SOUND SYNTHESIZER \u2014 analog rate generators, drumkit storage (oaDrumkitAudio), resident oscillators & patch synthesis.",
   "topic": "APK.audio/Gui/Display/SoundSynth",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.SoundSynth/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.SoundSynth/index.html"
 }
