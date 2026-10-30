@@ -1,13 +1,14 @@
 {
   "id": "SoundSynth",
   "name": "Sound Synthesizer Engine",
-  "icon": "\ud83c\udf9b\ufe0f",
+  "icon": "🎛️",
   "group": "Pipeline",
-  "subGroup": "01 \u00b7 Event",
+  "subGroup": "01 · Event",
   "kind": "web",
   "class": "execution",
-  "description": "EVENT: SOUND SYNTHESIZER \u2014 analog rate generators, drumkit storage (oaDrumkitAudio), resident oscillators & patch synthesis.",
-  "topic": "APK.audio/Gui/Display/SoundSynth",
+  "description": "EVENT: SOUND SYNTHESIZER — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The drumkit synth runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/SoundSynth/oaDrumkitAudio.js).",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.SoundSynth/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.SoundSynth/index.html",
+  "entry": "index.html",
+  "tech": "web"
 }
