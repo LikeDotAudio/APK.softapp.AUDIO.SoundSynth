@@ -4,7 +4,7 @@ Is `AUDIO.SoundSynth` deployed? Written by `.apk.scripts/smoke.py` from the modu
 
 ← [Wiki home](../README.md)
 
-**✅ PASS** — 2/2 checks, since 2026-10-30 12:50 EDT
+**✅ PASS** — 2/2 checks, since 2026-10-30 12:51 EDT
 
 | Check | Target | Result | Detail |
 |---|---|---|---|
@@ -13,4 +13,4 @@ Is `AUDIO.SoundSynth` deployed? Written by `.apk.scripts/smoke.py` from the modu
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/AUDIO/AUDIO.SoundSynth`
 
-<!-- smoke:sig a220a508380e since 2026-10-30 12:50 EDT -->
+<!-- smoke:sig 13a8d179bcce since 2026-10-30 12:51 EDT -->
