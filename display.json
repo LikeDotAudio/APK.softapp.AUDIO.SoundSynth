@@ -1,14 +1,8 @@
 {
-  "id": "SoundSynth",
   "name": "Sound Synthesizer Engine",
   "icon": "🎛️",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: SOUND SYNTHESIZER — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The drumkit synth runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/SoundSynth/oaDrumkitAudio.js).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.SoundSynth/index.html",
-  "entry": "index.html",
-  "tech": "web"
+  "description": "EVENT: SOUND SYNTHESIZER — a pointer: this tile opens AUDIO.Sampler, the home of the shared 16-voice drum-kit synth (look for the pads, which all play through it). Nothing is built in this repo.",
+  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"
 }
