@@ -3,6 +3,6 @@
   "icon": "🎛️",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "description": "EVENT: SOUND SYNTHESIZER — a pointer: this tile opens AUDIO.Sampler, the home of the shared 16-voice drum-kit synth (look for the pads, which all play through it). Nothing is built in this repo.",
-  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"
+  "description": "EVENT: SOUND SYNTHESIZER — a pointer: this tile opens AUDIO.Sampler, the home of the shared 16-voice drum-kit synth (it opens on #/pads). Nothing is built in this repo.",
+  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html#/pads"
 }
